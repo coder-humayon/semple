@@ -1,0 +1,56 @@
+
+@import "tailwindcss";
+
+.container{
+  @apply max-w-[1320] mx-auto
+}
+@theme {
+  --font-inter: "Inter", sans-serif; 
+  --shadow-service: 0px 0px 10px 2px rgba(0, 0, 0, 0.25); 
+}
+
+
+
+
+
+
+@layer {
+  .menu ul li a {
+    font-size: 18px;
+    color: #fff;
+    font-weight: 400;
+    line-height: 26px;
+    font-family: "Inter", sans-serif;
+    transition: ease-in-out 0.3s;
+  }
+  .menu ul li a:hover {
+    color: #4756DF;
+    font-weight: 700;
+  }
+  .slick-dots li button {
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    background: #4756DF !important;
+  }
+  .slick-dots li button:before {
+    color: transparent !important;
+  }
+  .slick-dots li.slick-active button{
+    background-color: #fff !important;
+    position: relative ;
+    transition: all linear 0.5s;
+  }
+  .slick-dots li.slick-active button::before{
+    width: 16px !important;
+    height: 16px !important;
+    border-radius: 50% !important;
+    background-color: #4756DF !important;
+    top: 50%!important;
+    left: 50%!important;
+    transform: translate( -50% ,-50%)!important;
+  }
+  .slick-center .review-item {
+    background: #F4EFEF;
+  }
+}
